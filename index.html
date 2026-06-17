@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar with media qurey + hero
+    </title>
+
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="Coffee.png" type="image/x-icon">
+
+    <!-- font awesome  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0px;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .countainer {
+            display: flex;
+            background-color: bisque;
+            background-image: url(Coffee.png);
+            background-size: cover;
+            background-position: center;
+            flex-direction: column;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            gap: 100px;
+            text-decoration: rgb(98, 255, 0);
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+
+        a,
+        i {
+            text-decoration: none;
+            color: rgb(89, 68, 165);
+            font-size: 1.5rem;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: lab(88.16% -80.74 59.57);
+            background: linear-gradient(to right, tomato, rgba(144, 144, 192, 0.949));
+            padding: 10px;
+            box-shadow: 10px 10px 10px rgba(4, 76, 4, 0.756);
+            border-radius: 0 0 10px 10px;
+        }
+
+        span {
+            font-size: bold;
+            color: rgb(255, 7, 7);
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        a,
+        i:visited {
+            background-color: rgba(53, 177, 199, 0.689);
+            color: rgba(41, 131, 228, 0.715);
+            border: 2px;
+            padding: 3px;
+        }
+
+        a,
+        i:hover {
+            background-color: rgba(62, 159, 214, 0.345);
+            color: rgba(22, 96, 233, 0.773);
+            border: 2px;
+            padding: 3px;
+        }
+        .h1{
+            color:white;
+            background-color: rgb(34, 70, 231);
+        }
+        .p1{
+            color: white;
+              background-color: rgb(34, 70, 231);
+        }
+
+        #btn,
+        .menu-icon {
+            display: none;
+        }
+
+        .brand img {
+            width: 10%;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+        }
+
+        /*mobile code */
+        @media (max-width: 756px) {
+            header {
+                flex-wrap: wrap;
+            }
+
+            .menu-icon {
+                display: block;
+            }
+
+            ul {
+                flex-direction: column;
+            }
+
+            nav {
+                width: 100%;
+                display: none;
+            }
+
+            .menu-icon~nav {
+                display: block;
+            }
+
+            #btn:checked~nav {
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="brand">
+            <img src="Coffee.png" alt="coffee pics">
+            <a href="#">Brand <span>logo</span></a>
+        </div>
+
+        <input type="checkbox" id="btn">
+        <label for="btn"><i class="fas fa-bars menu-icon"></i></label>
+
+        <nav>
+            <ul>
+                <li> <a href="#">Home</a></li>
+                <li><a href="#">about us</a></li>
+                <li><a href="#">services</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><i class="fas fa-bag-shopping"></i></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="countainer">
+        <h1 class="h1">welcome</h1>
+        <p class="p1">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <button>click me</button>
+
+    </div>
+</body>
+
+</html>
